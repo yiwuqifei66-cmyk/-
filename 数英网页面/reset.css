@@ -1,0 +1,194 @@
+h1,h2,h3,h4{
+    font-size: 180%;
+}
+body{
+    padding: 0;
+    margin: 0;
+    font-family: -apple-system, system-ui, Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif;
+    font-size: 100%;
+    color: #333;
+    word-wrap: break-word;
+}
+div{
+    display: block;
+    unicode-bidi: isolate;
+}
+*,*::after,*::before{
+    box-sizing: border-box;
+}
+fieldset, img {
+    border: 0 none;
+}
+.site_auto{
+    margin: 0 auto;
+    width: 1000px;
+}
+.f_l{
+    float: left;
+}
+.f_r{
+    float:right;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+    color: #333;
+    outline: none;
+}
+img{
+    overflow: clip;
+    overflow-clip-margin: content-box;
+}
+.head_top{
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-size: 0.75em;
+    position: relative;
+    z-index: 101;
+}
+/* 搜索框 */
+.head_r{
+    width: 510px;
+}
+.head_search{
+    position: relative;
+    height: 31px;
+    border: 2px solid #ff3366;
+    border-right:0 none ;
+    overflow: hidden;
+}
+.head_search input {
+    outline: none;
+    border: 0 none;
+    width: 320px;
+    padding: 0 5px;
+    vertical-align: middle;
+    height: 31px;
+    line-height: 31px;
+    font-family: Arial;
+    color: #666;
+    font-size: 14px;
+}
+.search_select{
+    height: 31px;
+    border: none;
+    outline: none;
+    background-color: #fff;
+    padding: 0 8px;
+    vertical-align: middle;
+    border-left: 1px solid #ddd;
+    cursor: pointer;
+}
+.clearfix::after{
+    content:"";
+    display: table;
+    clear: both;
+}
+.search_btn{
+    height: 31px;
+    border: 2px solid #ff3366;
+    border-left: none;
+    background-color: #ff3366;
+    cursor: pointer;
+    color: white;
+    outline: none;
+    padding: 0 12px;/*让图标变胖一点*/
+    /* 调整图标到中间 */
+    display: flex;
+    align-items: center;/*上下*/
+    justify-content: center;/*左右*/
+
+}
+.search_btn .fa{
+    font-size: 18px;
+}
+/* 导航栏 */
+.nav{
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    position: relative;
+    background: #333;
+}
+.nav .nav_li{
+    float: left;
+    margin: 0;
+    padding: 0;
+}
+.nav a{
+    color: #fff;
+    height: 50px;
+    line-height: 50px;
+    font-size: 1em;
+
+}
+.nav li{
+    z-index: 100;
+    float: left;
+    list-style: none;
+    margin-right: 35px;
+}
+.w_82{
+    width: 82px;
+}
+
+
+.w_88{
+    width: 88px;
+}
+.con_nav{
+    border-bottom:1px #f1f1f1 solid  ;
+}
+.content{
+    width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    bottom: -1px;
+}
+.con_nav .con_ul{
+    position: relative;
+    margin-left: -80px;
+}
+.con_nav .con_ul li{
+    float: left;
+    display: inline;
+
+}
+.con_nav .con_ul li a{
+    display: inline-block;
+    padding: 19px 20px 14px;
+    height: 27px;
+    line-height: 27px;
+}
+/* 中间内容 */
+#wrap{
+    width: 1000px;
+    margin: 0 auto;
+    padding: 30px 0 60px;
+}
+.con_mid{
+    width: 700px;
+    float: left;
+}
+.con_mid .w_660{
+    width: 660px;
+}
+.con_mid span a{
+    float:right;
+    width: 40px;
+    background-color: #d4b886;   
+    height: 100px;
+}
+.comment{
+    height: 34px;
+}
+.con_r{
+    width: 260px;
+    float: right;
+}
+.flex{
+    display: flex;
+}
+.flex_1{
+    flex: 1;
+}
